@@ -43,3 +43,7 @@ jobs:
         if: ${{ inputs.fehlerfall }}
         continue-on-error: true
         run: grep -c "FATAL" daten/server.log
+      
+      - name: Aufgabe 1 - INFO zählen
+        run: grep -c "INFO" daten/server.log
+          
